@@ -2,12 +2,12 @@
 # frozen_string_literal: true
 
 cask "grock" do
-  version "1.0.3"
-  sha256 "189e030f137f424a132cd2b037016389bbefbeff9e17e95c06a1f670e3bd934a"
+  version "1.1.0"
+  sha256 "267a58d15d0ea31823e2cc081f63e38aae3b2be769fc59fd69083dbf59df0c92"
 
   url "https://github.com/jaredatch/grock/releases/download/v#{version}/Grock-#{version}-arm64.zip"
   name "Grock"
-  desc "Launcher for grok.com with a global hotkey and Quick Chat"
+  desc "Desktop app for grok.com with a global hotkey and Quick Chat"
   homepage "https://github.com/jaredatch/grock"
 
   livecheck do
