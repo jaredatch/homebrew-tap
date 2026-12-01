@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "grock" do
-  version "1.1.0"
-  sha256 "267a58d15d0ea31823e2cc081f63e38aae3b2be769fc59fd69083dbf59df0c92"
+  version "1.1.1"
+  sha256 "a3273aac5e7073b8fee8e1e33c4ec1363fa94b6db799ec9bff4869350a8f117c"
 
   url "https://github.com/jaredatch/grock/releases/download/v#{version}/Grock-#{version}-arm64.zip"
   name "Grock"
